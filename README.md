@@ -1,30 +1,40 @@
-Hi there, I’m Theodora 👋
+# Hi, I'm Theodora 👋
 
-I’m a software developer with a passion for building thoughtful digital experiences and using technology to make the web more inclusive.
+Full-stack developer | AI researcher | Lead Developer at Tekkdose Ltd
+Newcastle upon Tyne, UK
 
-I enjoy turning ideas into real, deployed products and I’m especially interested in how AI can improve accessibility and remove barriers for users of all abilities.
+I build user-centred, impactful digital solutions. I develop scalable web and
+mobile applications that balance functionality with great user experience, and I
+follow DevOps practices to keep deployment and maintenance smooth.
 
-💻 What I Do
+My work is driven by an interest in using AI responsibly to improve
+accessibility, usability and everyday digital interactions. My MSc research
+explored this directly: I built an LLM-powered system to detect and optimise
+WCAG accessibility shortcomings in web interfaces, and that work continues to
+shape how I build inclusive technology.
 
-Build web applications using React, JavaScript, PHP, and SQL
+## Featured work
+- **WCAG-LLM (Ollama)**: an experimental system that reads web and software UIs,
+  detects accessibility shortcomings and optimises them. [Public Repository]
+- **Client and product work**: private repos, documented as case studies in my
+  [portfolio](https://theodoraorji.netlify.app)
 
-Design and develop user-focused solutions from concept to deployment
+## Tech
+TypeScript, JavaScript, React, Next.js, Node.js, PHP, SQL, Python, Java,
+React Native, Tailwind CSS, MongoDB | AWS and DevOps practices
 
-Explore AI-driven approaches to accessibility and inclusive design
+## Beyond code
+- **Technical trainer at TekkLab**: teaching AI-focused product managers
+  developer workflows and responsible AI governance
+- **Founder of Catch Them Young (CaThY)**: a girls-in-STEM initiative introducing
+  children aged 8 to 14 to technology
+- **Speaker**: sharing insights on AI, accessibility and emerging technologies
+  [links in Portfolio]
+- **Mentor**: supporting aspiring developers, particularly women, through Women in Tech North East and ongoing
+  bootcamp mentoring
+- **Member of the Society of Research Software Engineering**
 
-Contribute to community learning through mentoring and volunteering at code clubs
-
-🌱 Currently Growing In
-
-Applying AI to real-world accessibility challenges
-
-Expanding products and scaling features in live environments
-
-Deepening my knowledge of modern frontend architecture and performance
-
-Research-driven development and experimentation
-
-🤝 Open To
+## Open To
 
 Collaborating on meaningful, impact-driven projects
 
@@ -32,18 +42,7 @@ Conversations around accessibility, AI, and inclusive technology
 
 Speaking opportunities, workshops, and community initiatives
 
-💬 Ask Me About
-
-Frontend development and project building
-
-Web accessibility and WCAG in practice
-
-Merging ideas into working products
-
-Starting your journey in tech
-
-📫 Let’s Connect
-
-You can reach me via LinkedIn or Instagram or explore my repositories to see what I’ve been working on.
+## Connect
+[Portfolio](https://theodoraorji.netlify.app) | You can reach me via LinkedIn or Instagram.
 
 Always learning. Always building. Always looking for ways tech can do more good.
