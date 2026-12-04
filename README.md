@@ -33,6 +33,7 @@ React Native, Tailwind CSS, MongoDB | AWS and DevOps practices
 - **Mentor**: supporting aspiring developers, particularly women, through Women in Tech North East and ongoing
   bootcamp mentoring
 - **Member of the Society of Research Software Engineering**
+- **Member of BCS The Chartered Institute For IT**
 
 ## Open To
 
