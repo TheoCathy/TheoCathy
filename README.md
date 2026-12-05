@@ -43,6 +43,11 @@ Conversations around accessibility, AI, and inclusive technology
 
 Speaking opportunities, workshops, and community initiatives
 
+## Collaboration and Contribution
+Contributions are welcome! You can help by submitting issues, improving documentation, adding features, or reviewing pull requests.
+
+If a project helps you, please consider starring ⭐ it.
+
 ## Connect
 [Portfolio](https://theodoraorji.netlify.app) | You can reach me via LinkedIn or Instagram.
 
